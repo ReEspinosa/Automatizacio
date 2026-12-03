@@ -93,6 +93,11 @@ CAMPAIGNS = {
             "Llénalo y te contactan para mostrarte cómo funciona. ¡Cuéntame cómo te va!"
         ),
     },
+    "libro": {
+        "message": "holaaa 🫶🏼\naquí tienes la máquina de libros, diviértete explorando nuevos títulos 📚✨",
+        "link": "https://reespinosa.github.io/books/",
+        "button": "📚 Ver libros",
+    },
     # Para agregar otra palabra, copia un bloque de arriba y cambia los valores.
     # Si no lleva "link" ni "button", se manda solo el texto (máx. ~1000 caracteres).
 }
@@ -102,6 +107,7 @@ for _key, _cfg in CAMPAIGNS.items():
 # Variantes que mandan lo mismo que otra palabra
 # (mayúsculas y acentos ya se ignoran solos: FÍSICA, Física, fisica... = "fisica")
 CAMPAIGNS["cursos"] = CAMPAIGNS["curso"]
+CAMPAIGNS["libros"] = CAMPAIGNS["libro"]
 
 FOLLOW_BUTTON_TEXT = "✅ Ya te sigo"
 FOLLOW_PAYLOAD_PREFIX = "FOLLOW_CHECK:"
