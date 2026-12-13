@@ -98,6 +98,23 @@ CAMPAIGNS = {
         "link": "https://reespinosa.github.io/books/",
         "button": "📚 Ver libros",
     },
+    "hack": {
+        # Sin botón: texto tal cual con sus dos links (Instagram los hace clickeables)
+        "message": (
+            "Holaaa! 👋\n"
+            "Aquí tienes toda la info de Hackatón México 🚀\n"
+            "👉 https://hackatonmexico.com\n"
+            "Ahí puedes consultar las bases, los premios y cómo participar.\n"
+            "📅 Cierre de entregas: 15 de diciembre\n"
+            "🏆 Anuncio de ganadores: 19 de diciembre\n"
+            "💰 Más de $1,000,000 MXN en premios y recursos.\n"
+            "Puedes participar de manera individual o en equipo, desde cualquier parte de México.\n\n"
+            "Y si quieres ir a la fiesta de cierre del hackatón en Ciudad de México, aquí puedes registrarte: "
+            "https://luma.com/8sx2tc5v\n"
+            "Sigue a @aibuildersmx y @mipey.mx para no perderte las novedades.\n\n"
+            "Mucha suerte!"
+        ),
+    },
     # Para agregar otra palabra, copia un bloque de arriba y cambia los valores.
     # Si no lleva "link" ni "button", se manda solo el texto (máx. ~1000 caracteres).
 }
