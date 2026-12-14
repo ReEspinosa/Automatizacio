@@ -49,11 +49,6 @@ CAMPAIGNS = {
         "link": "https://drive.google.com/drive/folders/1uQIzXDYUGsg4DkG7Qdf-hlW0gKSN6lRw?usp=sharing",
         "button": "📂 Ver drive",
     },
-    "curso": {
-        "message": "Listo, aquí tienes el link del Google AI Professional Certificate en Coursera 🤍",
-        "link": "https://bit.ly/3Tg8MyK",
-        "button": "🎓 Ver curso",
-    },
     "fisica": {
         "message": "holaaa 🫶🏼\naquí tienes la info del Premio Nobel de Física 2026:",
         "link": "https://www.nobelprize.org/prizes/physics/2026/popular-information/",
@@ -123,7 +118,6 @@ for _key, _cfg in CAMPAIGNS.items():
 
 # Variantes que mandan lo mismo que otra palabra
 # (mayúsculas y acentos ya se ignoran solos: FÍSICA, Física, fisica... = "fisica")
-CAMPAIGNS["cursos"] = CAMPAIGNS["curso"]
 CAMPAIGNS["libros"] = CAMPAIGNS["libro"]
 
 FOLLOW_BUTTON_TEXT = "✅ Ya te sigo"
